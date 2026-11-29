@@ -1,0 +1,81 @@
+# Intent Classification Prompts for LIVC
+# 
+# These prompts are used by the IntentClassifier to determine the narrative role of video frames.
+# Each category maps to multiple descriptive phrases that capture the essence of that intent.
+#
+# Narrative order: intro → establishing → cooking → plated → end
+# - intro: Restaurant exterior, building facades
+# - establishing: Empty plates, prep area before cooking
+# - cooking: Active cooking process
+# - plated: Finished dish presentation (HERO shot)
+# - atmosphere: Restaurant interior, dining ambiance
+# - end: Empty plates after meal, closing scenes
+
+intro:
+  - "restaurant exterior view"
+  - "restaurant sign facade"
+  - "entrance doorway"
+  - "wide establishing shot"
+  - "street view of restaurant"
+  - "building exterior"
+  - "front of eating place"
+  - "cafe exterior"
+  - "dining place outside"
+
+establishing:
+  - "empty plate before cooking"
+  - "empty dish before meal"
+  - "clean plate ready for food"
+  - "empty bowl before ingredients"
+  - "blank serving dish"
+  - "preparation area empty"
+  - "ingredients on counter before cooking"
+  - "raw ingredients ready"
+  - "empty cooking surface"
+  - "kitchen setup before cooking"
+
+cooking:
+  - "chef cooking food"
+  - "hands preparing meal"
+  - "sizzling pan on stove"
+  - "food cooking in pot"
+  - "kitchen cooking action"
+  - "stirring food"
+  - "frying ingredients"
+  - "cooking process"
+  - "meal preparation"
+  - "culinary activity"
+
+plated:
+  - "finished dish presentation"
+  - "plated meal ready to serve"
+  - "gourmet food on plate"
+  - "complete meal presentation"
+  - "beautifully arranged food"
+  - "served dish"
+  - "final food presentation"
+  - "ready to eat meal"
+  - "decorated plate"
+  - "culinary masterpiece"
+
+atmosphere:
+  - "restaurant interior dining"
+  - "people eating together"
+  - "dining area ambiance"
+  - "restaurant customers"
+  - "busy restaurant scene"
+  - "dining atmosphere"
+  - "restaurant decor"
+  - "eating establishment interior"
+
+end:
+  - "empty plate after eating"
+  - "clean plate after meal"
+  - "finished eating leftovers"
+  - "empty dish after dinner"
+  - "restaurant closing time"
+  - "end of meal scene"
+  - "after dining empty plate"
+  - "finished restaurant service"
+  - "goodbye restaurant scene"
+  - "end of dining experience"
