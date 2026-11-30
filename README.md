@@ -1,8 +1,12 @@
 # <sub>Console</sub> LIVC Smart Studio
 
+**Project date** · February 2026
+
 Turn a video or a folder of clips into an editable story sequence. LIVC stands for **Local Intelligent Video Curator**.
 
-**Legacy prototype** by AbdulRafay Moeen. The release preserves the early editor and its local curation pipeline.
+**Legacy prototype** by AbdulRafay Moeen.
+
+![LIVC Smart Studio editor](docs/screenshot.png)
 
 - Analyze footage to find scene boundaries and rank shots for visual quality and content.
 - Use Story Mode to assemble a hook, an intro, a main sequence, and highlights, or keep clips in chronological order.
@@ -28,7 +32,7 @@ npm ci
 npm run dev
 ```
 
-Open [the local editor](http://127.0.0.1:5173/), select a folder containing MP4 or MOV files, and analyze a video to populate the timeline. Model weights may download on first analysis. Media, analysis caches, and exports live in the selected project folder.
+Open [the local editor](http://127.0.0.1:5173/). Paste the path to a folder of MP4 or MOV clips and press Enter. Analyze a video, then arrange the selected shots on the timeline before exporting. Model weights may download on first analysis. Media, analysis caches, and exports live in the selected project folder.
 
 ## License and credits
 
